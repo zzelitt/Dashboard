@@ -212,11 +212,11 @@ aside .bottom-links > *:hover {
 }
 
 .nav-bottom #sub {
-    font-size: clamp(1.1rem, 1.8vw, 1.3rem);
+    font-size: clamp(0.8rem, 1.8vw, 1.3rem);
 }
 
 .nav-bottom #username {
-    font-size: clamp(1.4rem, 2vw, 1.6rem);
+    font-size: clamp(1.2rem, 2vw, 1.6rem);
 }
 
 .nav-top {
@@ -227,7 +227,7 @@ aside .bottom-links > *:hover {
 }
 
 .nav-top svg {
-    height: 2rem;
+    height: 1.8rem;
     margin-right: 10px;
 }
 
@@ -467,6 +467,10 @@ main {
         position: fixed;
         width: 300px;
         display: none;
+    }
+    .nav-bottom button {
+        padding: 5px 10px;
+        font-size: 0.7rem;
     }
     .show {
         display: block;
