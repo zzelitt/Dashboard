@@ -227,8 +227,12 @@ aside .bottom-links > *:hover {
 }
 
 .nav-top svg {
-    height: 1.8rem;
+    height: 2rem;
     margin-right: 10px;
+}
+
+.nav-top .sidebar-icon {
+    margin-right: 10vw;
 }
 
 .nav-top input {
@@ -461,16 +465,31 @@ main {
         grid-template-columns: 1fr;
     }
     main {
-        grid-template-columns: 90vw;
+        grid-template-columns: minmax(0, 1fr);
     }
     aside {
         position: fixed;
         width: 300px;
         display: none;
     }
+    .nav-top svg {
+        height: 1.5rem;
+    }
     .nav-bottom button {
         padding: 5px 10px;
         font-size: 0.7rem;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .nav-bottom {
+        justify-content: center;
+    }
+    .nav-bottom #sub {
+        font-size: 0.6rem;
+    }
+
+    .nav-bottom #username {
+        font-size: 0.8rem;
     }
     .show {
         display: block;
